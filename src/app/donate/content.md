@@ -20,16 +20,16 @@ paymentMethodsText: We accept donation via **Bank BCA (IDR)** and **Bank
 donationMethods:
   - title: Bank BCA (IDR)
     bankName: Bank BCA
-    accountName: Muhammad Wisnu Darmawan
+    accountName: Goodwill Bryan Lion
     accountDetails: |-
-      Account number: 468-046-6411
+      Account number: 510-506-8163
       (please use 001 as the last three digits for easy tracking)
     qrCodeSrc: ""
   - title: Local Transfer (SGD)
     bankName: DBS Bank Pte. Ltd.
-    accountName: Muhammad Wisnu Darmawan
-    accountDetails: "PayNow Number: +6596860658"
-    qrCodeSrc: /donate/paynow-qr-icn.jpg
+    accountName: Goodwill Bryan Lion
+    accountDetails: "PayNow Number: +6590460755"
+    qrCodeSrc: /donate/paynow-qr.png
 otherMethodsTitle: Other Methods
 otherMethodsDescription: If you are unable to donate through the above methods,
   please fill in the form so our team can reach out to you directly.
