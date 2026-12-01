@@ -20,7 +20,7 @@ paymentMethodsText: We accept donation via **Bank BCA (IDR)** and **Bank
 donationMethods:
   - title: Bank BCA (IDR)
     bankName: Bank BCA
-    accountName: Muhammad Wisnu Darmawan
+    accountName: Goodwill Bryan Lion
     accountDetails: |-
       Account number: 468-046-6411
       (please use 001 as the last three digits for easy tracking)
