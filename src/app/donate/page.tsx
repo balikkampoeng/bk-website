@@ -38,11 +38,15 @@ export default function DonatePage() {
     const [name, setName] = useState("");
     const [email, setEmail] = useState("");
     const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isLoading, setIsLoading] = useState(false);
+    const [error, setError] = useState("");
 
     const lambdaEndpoint = process.env.NEXT_PUBLIC_LAMBDA_ENDPOINT;
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
+        setIsLoading(true);
+        setError("");
 
         try {
             const response = await fetch(lambdaEndpoint || "", {
@@ -60,10 +64,12 @@ export default function DonatePage() {
             if (response.ok) {
                 setIsSubmitted(true);
             } else {
-                console.error("Failed to submit donation inquiry");
+                setError("Something went wrong. Please try again.");
             }
-        } catch (error) {
-            console.error("Error submitting donation inquiry:", error);
+        } catch {
+            setError("Something went wrong. Please try again.");
+        } finally {
+            setIsLoading(false);
         }
     };
 
@@ -165,13 +171,19 @@ export default function DonatePage() {
                                     className="flex-1 border border-primary-brown rounded px-3 py-2 text-sm focus:outline-none focus:ring-2"
                                 />
                             </div>
+                            {error && (
+                                <p className="text-red-500 text-sm text-center">
+                                    {error}
+                                </p>
+                            )}
                             <div className="flex justify-center pt-4">
                                 <Button
                                     type="submit"
                                     variant="outline"
                                     className="rounded-full px-8 font-bold"
+                                    disabled={isLoading}
                                 >
-                                    SUBMIT
+                                    {isLoading ? "Submitting..." : "SUBMIT"}
                                 </Button>
                             </div>
                         </form>

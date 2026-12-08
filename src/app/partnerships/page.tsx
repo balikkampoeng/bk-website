@@ -24,9 +24,13 @@ export default function PartnershipPage() {
     const [organisation, setOrganisation] = useState("");
     const [message, setMessage] = useState("");
     const [isSubmitted, setIsSubmitted] = useState(false);
+    const [isLoading, setIsLoading] = useState(false);
+    const [error, setError] = useState("");
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
+        setIsLoading(true);
+        setError("");
 
         try {
             const response = await fetch(
@@ -48,10 +52,12 @@ export default function PartnershipPage() {
             if (response.ok) {
                 setIsSubmitted(true);
             } else {
-                console.error("Failed to submit partnership inquiry");
+                setError("Something went wrong. Please try again.");
             }
-        } catch (error) {
-            console.error("Error submitting partnership inquiry:", error);
+        } catch {
+            setError("Something went wrong. Please try again.");
+        } finally {
+            setIsLoading(false);
         }
     };
 
@@ -161,13 +167,19 @@ export default function PartnershipPage() {
                                     className="w-full border border-gray-300 rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary-brown"
                                 />
                             </div>
+                            {error && (
+                                <p className="text-red-500 text-sm text-center">
+                                    {error}
+                                </p>
+                            )}
                             <div className="flex justify-center pt-4">
                                 <Button
                                     type="submit"
                                     variant="outline"
                                     className="rounded-full px-8"
+                                    disabled={isLoading}
                                 >
-                                    SUBMIT
+                                    {isLoading ? "Submitting..." : "SUBMIT"}
                                 </Button>
                             </div>
                         </form>
