@@ -2,9 +2,9 @@ backend:
     name: github
     repo: balikkampoeng/bk-website
     branch: main
-    base_url: https://bk.juanfrederick.com
+    base_url: https://www.balikkampoeng.com
     auth_endpoint: api/auth
-    api_root: https://bk.juanfrederick.com/api/github
+    api_root: https://www.balikkampoeng.com/api/github
 
 media_folder: public/img
 public_folder: /img
