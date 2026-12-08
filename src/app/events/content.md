@@ -23,6 +23,15 @@ events:
           ends. We believe that Boyolali's greatest strength lies not only in
           its beautiful landscapes and rich heritage, but also in the
           resilience, kindness, and potential of its people."
+      - imageUrl: /events/2026-hike.jpg
+        eventType: "beloem balik kampoeng:"
+        eventName: Go For Your Mountain
+        description: In collaboration with Youth Corps Singapore, volunteers accompanied
+          seniors on a hike at Mount Faber, offering support and encouragement
+          throughout the journey. Through meaningful conversations and shared
+          experiences, the initiative aimed to foster intergenerational
+          connections, promote active ageing, and build a strong spirit of
+          companionship and empathy.
       - imageUrl: /events/2026-beach-clean-up.jpg
         eventType: "beloem balik kampoeng:"
         eventName: Beach Clean Up
