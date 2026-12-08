@@ -1,7 +1,7 @@
 backend:
     name: github
-    repo: dreonic/bk-website
-    branch: decap-cms
+    repo: balikkampoeng/bk-website
+    branch: main
     base_url: https://bk.juanfrederick.com
     auth_endpoint: api/auth
     api_root: https://bk.juanfrederick.com/api/github
