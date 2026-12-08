@@ -133,8 +133,8 @@ export default function Home() {
                 <div className="relative flex flex-col items-center lg:items-end w-full lg:w-2/3 px-6 md:px-16 py-8 md:py-12">
                     <div className="w-full flex justify-end">
                         <Image
-                            src="/textboyolali.svg"
-                            alt="Boyolali"
+                            src="/textlombok.svg"
+                            alt="Lombok"
                             width={900}
                             height={220}
                             priority
@@ -143,12 +143,12 @@ export default function Home() {
                     </div>
 
                     <p className="text-sm md:text-xl mt-8 md:mt-[3rem] text-center lg:text-end font-normal">
-                        Balik Kampoeng 2026 will head to Boyolali, a vibrant
+                        Balik Kampoeng 2027 will head to Lombok, a vibrant
                         community known for its rich culture and warm-hearted
                         residents. Volunteers will engage in projects that
-                        support local education and environmental
-                        sustainability, creating meaningful impact while
-                        learning from the community.
+                        support environmental sustainability and local
+                        community development, creating meaningful impact
+                        while learning from the community.
                     </p>
                 </div>
             </div>
