@@ -33,21 +33,19 @@ export default function PartnershipPage() {
         setError("");
 
         try {
-            const response = await fetch(
-                "https://ugaccavdisoogmc3eixgwufq5m0mztfv.lambda-url.ap-southeast-1.on.aws/",
-                {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json",
-                    },
-                    body: JSON.stringify({
-                        name,
-                        email,
-                        organisation,
-                        message,
-                    }),
-                }
-            );
+            const response = await fetch("/api/contact", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                    name,
+                    email,
+                    organisation,
+                    message,
+                    type: "partnership inquiry",
+                }),
+            });
 
             if (response.ok) {
                 setIsSubmitted(true);

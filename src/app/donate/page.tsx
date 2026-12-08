@@ -41,15 +41,13 @@ export default function DonatePage() {
     const [isLoading, setIsLoading] = useState(false);
     const [error, setError] = useState("");
 
-    const lambdaEndpoint = process.env.NEXT_PUBLIC_LAMBDA_ENDPOINT;
-
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
         setIsLoading(true);
         setError("");
 
         try {
-            const response = await fetch(lambdaEndpoint || "", {
+            const response = await fetch("/api/contact", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
